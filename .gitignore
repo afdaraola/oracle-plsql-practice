@@ -1,0 +1,29 @@
+# macOS
+.DS_Store
+
+# VS Code workspace settings
+.vscode/
+
+# Temporary and log files
+*.log
+*.tmp
+*.bak
+*.trc
+*.trm
+*.lst
+
+# Oracle wallet and credentials
+wallet/
+wallets/
+*.p12
+*.sso
+*.jks
+*.pem
+*.key
+
+# Environment files
+.env
+.env.*
+
+# Editor temporary files
+*~
