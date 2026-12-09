@@ -1,17 +1,19 @@
 # Oracle PL/SQL Development & Performance Engineering
 
-A practical Oracle database development repository focused on PL/SQL programming, SQL performance tuning, database troubleshooting, and enterprise development practices.
+A practical Oracle database engineering repository focused on advanced PL/SQL development, SQL performance tuning, database diagnostics, and enterprise database architecture.
 
-This repository serves as a hands-on workspace for building, testing, and documenting Oracle database solutions using Oracle SQL Developer for VS Code and SQLcl.
+This repository serves as a hands-on learning and professional development portfolio using Oracle Autonomous Database, Oracle SQL Developer for VS Code, SQLcl, and GitHub.
 
 ## Objectives
 
-- Develop reusable PL/SQL procedures, functions, and packages.
-- Apply effective exception handling and error logging strategies.
-- Understand Oracle execution plans and SQL performance metrics.
-- Investigate SQL efficiency, logical reads, and execution statistics.
-- Practise database development, troubleshooting, and deployment workflows.
-- Maintain SQL scripts using Git and GitHub.
+- Strengthen advanced Oracle SQL and PL/SQL development skills.
+- Develop practical SQL performance tuning and optimization expertise.
+- Understand execution plans, optimizer behavior, statistics, and indexing.
+- Apply effective PL/SQL performance techniques and bulk processing.
+- Build database troubleshooting and diagnostic capabilities.
+- Explore enterprise database architecture, high availability, and disaster recovery.
+- Prepare for Oracle Database performance tuning and professional certification.
+- Document practical exercises, performance findings, and engineering case studies.
 
 ## Development Environment
 
@@ -29,59 +31,82 @@ This repository serves as a hands-on workspace for building, testing, and docume
 ## Repository Structure
 
 ```text
-oracle/
-└── projects/
-    ├── Practice/
-    │   ├── hello_world.sql
-    │   ├── employee_pkg.pks.sql
-    │   ├── employee_pkg.pkb.sql
-    │   ├── debug_employee.sql
-    │   ├── 01_execution_plan.sql
-    │   ├── 02_sql_performance.sql
-    │   ├── 03_sql_efficiency.sql
-    │   ├── 04_application_sql_report.sql
-    │   ├── 05_high_frequency_sql.sql
-    │   ├── 07_error_handling.sql
-    │   ├── 08_error_backtrace.sql
-    │   └── 09_error_log_setup.sql
-    ├── packages/
-    ├── procedures/
-    ├── functions/
-    ├── triggers/
-    ├── views/
-    ├── tables/
-    ├── scripts/
-    ├── performance/
-    └── deployments/
+oracle-plsql-practice/
+│
+├── Practice/
+│   ├── PL_SQL/
+│   ├── SQL_TUNING/
+│   ├── ERROR_HANDLING/
+│   └── PERFORMANCE_DIAGNOSTICS/
+│
+├── Performance_Engineering/
+│   ├── execution_plans/
+│   ├── optimizer_statistics/
+│   ├── indexing/
+│   ├── sql_rewrites/
+│   └── plsql_optimization/
+│
+├── Database_Architecture/
+│   ├── database_design/
+│   ├── high_availability/
+│   ├── disaster_recovery/
+│   ├── security/
+│   └── cloud_architecture/
+│
+├── Case_Studies/
+│
+└── README.md
 ```
 
 ## Current Practice Areas
 
 ### 1. PL/SQL Development
-- Anonymous PL/SQL blocks
-- Stored procedures and functions
-- Package specifications and package bodies
-- Parameter handling and variable declarations
+- Anonymous PL/SQL blocks.
+- Stored procedures and functions.
+- Package specifications and package bodies.
+- Parameter handling and variable declarations.
+- Modular and reusable PL/SQL development.
 
 ### 2. SQL Performance Tuning
-- Execution plan analysis using `DBMS_XPLAN`
-- SQL execution statistics using `V$SQL`
-- Buffer gets and disk reads
-- SQL execution frequency and elapsed time
-- Application SQL analysis
+- Execution plan analysis using `DBMS_XPLAN`.
+- SQL execution statistics using `V$SQL`.
+- Buffer gets, disk reads, and elapsed time.
+- SQL execution frequency and efficiency.
+- Application SQL performance analysis.
 
 ### 3. Exception Handling and Diagnostics
-- Oracle predefined exceptions
-- `SQLCODE` and `SQLERRM`
-- `DBMS_UTILITY.FORMAT_ERROR_STACK`
-- `DBMS_UTILITY.FORMAT_ERROR_BACKTRACE`
-- Reusable error logging framework
+- Oracle predefined exceptions.
+- `SQLCODE` and `SQLERRM`.
+- `DBMS_UTILITY.FORMAT_ERROR_STACK`.
+- `DBMS_UTILITY.FORMAT_ERROR_BACKTRACE`.
+- Autonomous transaction-based error logging.
+- Reusable error logging framework.
 
-### 4. Database Engineering Practices
-- Modular PL/SQL development
-- SQL script organization
-- Version control with Git
-- Deployment script management
+### 4. Performance Engineering
+- Optimizer statistics and cardinality estimates.
+- Index selection and access paths.
+- Join methods and execution plans.
+- SQL rewrites and query optimization.
+- PL/SQL bulk processing and performance optimization.
+
+### 5. Database Architecture
+- Database design and data modeling.
+- High availability and disaster recovery.
+- Database security and access management.
+- Cloud database architecture.
+- Enterprise database engineering practices.
+
+## Performance Engineering Approach
+
+Practical tuning exercises will follow a consistent methodology:
+
+1. Establish a performance baseline.
+2. Identify the SQL or PL/SQL bottleneck.
+3. Examine the execution plan and runtime statistics.
+4. Understand the underlying Oracle behavior.
+5. Apply an appropriate optimization.
+6. Measure performance improvements.
+7. Document findings, trade-offs, and lessons learned.
 
 ## Connecting to Oracle
 
@@ -98,8 +123,6 @@ sql ADMIN@mydb_high
 The connection alias is configured through the local Oracle wallet and `TNS_ADMIN` environment variable.
 
 ## Git Workflow
-
-The repository uses Git for version control.
 
 ```bash
 # Check working tree
@@ -119,25 +142,24 @@ git push
 
 The repository intentionally excludes sensitive files, including:
 
-- Oracle wallet files and certificates
-- Database credentials
-- Environment configuration files
-- Private keys
-- Temporary logs and trace files
+- Oracle wallet files and certificates.
+- Database credentials.
+- Environment configuration files.
+- Private keys.
+- Temporary logs and trace files.
 
 Never commit database passwords, wallet files, or access tokens.
 
-## Future Areas of Development
+## Learning and Certification Roadmap
 
-- Advanced PL/SQL optimization
-- Bulk processing with `BULK COLLECT` and `FORALL`
-- Dynamic SQL and SQL injection prevention
-- Partitioning and indexing strategies
-- Analytical SQL and window functions
-- Advanced execution plan interpretation
-- Automated database deployment
-- Database monitoring and troubleshooting
+- Advanced Oracle SQL performance tuning.
+- Optimizer statistics and execution plan interpretation.
+- Indexing and partitioning strategies.
+- PL/SQL optimization and bulk processing.
+- Oracle performance diagnostics and monitoring.
+- Database architecture, high availability, and disaster recovery.
+- Oracle Database performance tuning certification preparation.
 
 ---
 
-**Purpose:** Continuous practical development in Oracle PL/SQL, SQL performance engineering, and enterprise database solutions.
+**Purpose:** Build and demonstrate practical expertise in Oracle PL/SQL development, SQL performance engineering, and enterprise database architecture.
